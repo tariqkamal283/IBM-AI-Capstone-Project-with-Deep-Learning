@@ -1,0 +1,1 @@
+This is the complete solution to the IBM AI Capstone Project with Machine Learning. I successfully completed the project and have uploaded it to this repository for others to learn from and use as a reference. Feel free to download or modify the code to suit your needs.
